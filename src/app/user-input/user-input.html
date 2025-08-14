@@ -1,33 +1,45 @@
-<form>
+<form (ngSubmit)="onCalculate()">
   <div class="input-group">
-    <label>INITIAL INVESTMENT</label>
-    <input
-      type="number"
-      [(ngModel)]="initalInvestment"
-      [ngModelOptions]="{ standalone: true }"
-      name="inital-investment"
-    />
-    <label>ANNUAL INVESTMENT</label>
-    <input
-      name="annual-investment"
-      type="number"
-      [(ngModel)]="annualInvestment"
-      [ngModelOptions]="{ standalone: true }"
-    />
-    <label>EXPECTED RETURN</label>
-    <input
-      type="number"
-      name="expected-return"
-      [(ngModel)]="expectedReturn"
-      [ngModelOptions]="{ standalone: true }"
-    />
-    <label>Duration</label>
-    <input
-      type="number"
-      name="duration"
-      [(ngModel)]="duration"
-      [ngModelOptions]="{ standalone: true }"
-    />
-    <button type="submit" (click)="onCalculate()">CALCULATE</button>
+    <p>
+      <label for="inital-investment">INITIAL INVESTMENT</label>
+      <input
+        type="number"
+        [(ngModel)]="initalInvestment"
+        [ngModelOptions]="{ standalone: true }"
+        id="inital-investment"
+      />
+    </p>
+    <p>
+      <label for="annual-investment">ANNUAL INVESTMENT</label>
+      <input
+        id="annual-investment"
+        type="number"
+        [(ngModel)]="annualInvestment"
+        [ngModelOptions]="{ standalone: true }"
+      />
+    </p>
   </div>
+  <div class="input-group">
+    <p>
+      <label for="expected-return">EXPECTED RETURN</label>
+      <input
+        type="number"
+        id="expected-return"
+        [(ngModel)]="expectedReturn"
+        [ngModelOptions]="{ standalone: true }"
+      />
+    </p>
+    <p>
+      <label for="duration">Duration</label>
+      <input
+        type="number"
+        id="duration"
+        [(ngModel)]="duration"
+        [ngModelOptions]="{ standalone: true }"
+      />
+    </p>
+  </div>
+  <p>
+    <button type="submit">CALCULATE</button>
+  </p>
 </form>

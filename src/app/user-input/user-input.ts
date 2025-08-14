@@ -25,5 +25,9 @@ export class UserInput {
       this.expectedReturn,
       this.duration
     );
+    this.initalInvestment = 0;
+    this.annualInvestment = 0;
+    this.expectedReturn = 0;
+    this.duration = 0;
   }
 }

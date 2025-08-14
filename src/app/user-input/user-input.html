@@ -1,1 +1,33 @@
-<p>user-input works!</p>
+<form>
+  <div class="input-group">
+    <label>INITIAL INVESTMENT</label>
+    <input
+      type="number"
+      [(ngModel)]="initalInvestment"
+      [ngModelOptions]="{ standalone: true }"
+      name="inital-investment"
+    />
+    <label>ANNUAL INVESTMENT</label>
+    <input
+      name="annual-investment"
+      type="number"
+      [(ngModel)]="annualInvestment"
+      [ngModelOptions]="{ standalone: true }"
+    />
+    <label>EXPECTED RETURN</label>
+    <input
+      type="number"
+      name="expected-return"
+      [(ngModel)]="expectedReturn"
+      [ngModelOptions]="{ standalone: true }"
+    />
+    <label>Duration</label>
+    <input
+      type="number"
+      name="duration"
+      [(ngModel)]="duration"
+      [ngModelOptions]="{ standalone: true }"
+    />
+    <button type="submit" (click)="onCalculate()">CALCULATE</button>
+  </div>
+</form>

@@ -1,1 +1,7 @@
-<router-outlet />
+<app-header> </app-header>
+<app-user-input (calculate)="onCalculate()"></app-user-input>
+@if(isCalculating()){
+<app-investment-results></app-investment-results>
+}@else {
+<p>Please enter some values and press "Calculate".</p>
+}
